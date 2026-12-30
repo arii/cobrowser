@@ -1,12 +1,20 @@
 # AGENTS.md
+
 ## Commands
-- `pnpm dev` - start the project
+
 - `pnpm test` - run the full test suite
 - `pnpm lint` - run the lint task
-- `pnpm format` - run the format task
+- `pnpm build` - build the project
+
 ## Code Map
+
+- `apps/` - application source
 - `packages/` - packages
-- `services/` - application source
+- `tests/` - automated tests
+- `docs/` - project documentation
+
 ## Conventions
-- Use `export` and `import` for TypeScript modules and `import` and `from` for Python modules.
-- Name Python test files `test_*.py`.
+
+- Use ESM `import` syntax.
+- Use `.ts` file extensions.
+- Name test files `*.test.ts`.
